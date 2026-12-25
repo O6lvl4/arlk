@@ -43,17 +43,17 @@ regenerated), with the same wasmtime v47.0.2, on macOS arm64.
 | File | v0.64.0 native | v0.64.0 WASM | 963df767b native | 963df767b WASM |
 |---|---|---|---|---|
 | spec/absorb_test.almd | 6/7 (*) | walled | 6/7 (*) | walled (#3450) |
-| spec/isabelle_test.almd | 3/3 | walled | 3/3 | walled (#3450) |
+| packages/proofimport/tests/isabelle_test.almd | 3/3 | walled | 3/3 | walled (#3450) |
 | spec/kernel_test.almd | 113/113 | walled | 113/113 | walled (#3450) |
 | spec/metamath_test.almd | 7/7 | walled | 7/7 | walled (#3450) |
 | src/absorb.almd | 4/4 | 4/4 | 4/4 | 4/4 |
-| src/agda.almd | 4/4 | walled | 4/4 | walled (#3450) |
+| packages/proofimport/src/agda.almd | 4/4 | walled | 4/4 | walled (#3450) |
 | src/almide_src.almd | 2/2 | 2/2 | 2/2 | 2/2 |
 | src/bundle.almd | 2/2 | 2/2 | 2/2 | 2/2 |
-| src/hol.almd | 4/4 | walled | 4/4 | **4/4** |
+| packages/proofimport/src/hol.almd | 4/4 | walled | 4/4 | **4/4** |
 | src/inductive.almd | **fails to build** | 1/1 | 1/1 | 1/1 |
 | src/lsp.almd | 2/2 | 2/2 | 2/2 | 2/2 |
-| src/metamath.almd | 3/3 | walled | 3/3 | **3/3** |
+| packages/proofimport/src/metamath.almd | 3/3 | walled | 3/3 | **3/3** |
 | src/package.almd | 3/3 | walled | 3/3 | **3/3** |
 | src/pretty.almd | **fails to build** | 5/5 | 5/5 | 5/5 |
 | src/syntax.almd | 11/11 | walled | 11/11 | walled (#3450) |

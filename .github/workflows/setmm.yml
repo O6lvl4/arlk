@@ -13,7 +13,7 @@ on:
     paths:
       - src/kernel.almd
       - src/term.almd
-      - src/metamath.almd
+      - packages/proofimport/src/metamath.almd
       - src/chunk.almd
       - .github/workflows/setmm.yml
 

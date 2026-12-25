@@ -95,7 +95,7 @@ Metamath's definitions (`df-an`, `df-bi`, ...) are axioms there, and they stay s
 
 OpenTheory is the proof exchange format of the HOL family. An *article* is a program for a stack
 machine whose commands build types, terms and theorems with HOL's primitive inference rules.
-`arlk absorb-hol` is an article reader written in Almide ([src/hol.almd](../src/hol.almd)): it runs the
+`arlk absorb-hol` is an article reader written in Almide ([packages/proofimport/src/hol.almd](../packages/proofimport/src/hol.almd)): it runs the
 article itself and writes down, for every theorem, a proof over [lib/hol.arlk](../lib/hol.arlk). No
 HOL system and no OpenTheory tool is run; [tools/opentheory/fetch.sh](../tools/opentheory/fetch.sh)
 only downloads the packages, which CI pins by checksum.
@@ -132,7 +132,7 @@ axioms, each next to its checked `nonempty` theorem).
 ### Agda
 
 Agda's checked terms are not exported (that needs a Haskell backend); instead `arlk absorb-agda`
-([src/agda.almd](../src/agda.almd)) reads an Agda module's source, in a subset (`data` with
+([packages/proofimport/src/agda.almd](../packages/proofimport/src/agda.almd)) reads an Agda module's source, in a subset (`data` with
 parameters and indices, `record` with `open`, `infix` declarations, signatures with implicit
 arguments, clauses by pattern matching with absurd patterns `()` and `with`, binary mixfix
 operators, `λ`, `Set`), and writes the same development as Arlk types and definitions: clauses
@@ -159,7 +159,7 @@ and `where` helpers). Supported source features and recorded checks are listed i
 
 ### Isabelle/HOL
 
-`arlk absorb-isabelle` ([src/isabelle.almd](../src/isabelle.almd)) reads an Isabelle theory's source,
+`arlk absorb-isabelle` ([packages/proofimport/src/isabelle.almd](../packages/proofimport/src/isabelle.almd)) reads an Isabelle theory's source,
 in a subset (`datatype` with type variables, `fun`/`primrec`/`definition` by equations,
 `lemma`s stating equations, `[simp]`, `declare`, Main's `nat` and `'a list` with `0`, `Suc`,
 numerals, `+`, `*`, `#`, `@`, `[a, b]`, `rev`, `length`, `map`), and writes Arlk types, definitions

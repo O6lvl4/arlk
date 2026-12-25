@@ -1,3 +1,6 @@
 [package]
 name = "arlk"
 version = "0.1.0"
+
+[dependencies]
+proofimport = { path = "packages/proofimport" }

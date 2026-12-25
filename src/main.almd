@@ -16,11 +16,11 @@ import self.syntax
 import self.kernel
 import self.checker
 import self.absorb
-import self.metamath
-import self.agda
-import self.isabelle
+import proofimport.metamath
+import proofimport.agda
+import proofimport.isabelle
 import self.lsp
-import self.hol
+import proofimport.hol
 import self.bundle
 import self.almide_src
 import self.package

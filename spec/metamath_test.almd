@@ -4,7 +4,7 @@ import fs
 import self.syntax
 import self.kernel
 import self.checker
-import self.metamath
+import proofimport.metamath
 
 let DB = "absorbed/metamath/set_prop.mm"
 let ABSORBED = "absorbed/metamath/set_prop.arlk"

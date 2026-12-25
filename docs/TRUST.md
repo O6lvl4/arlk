@@ -172,12 +172,12 @@ rests on the target room's assumptions (which `axioms` lists), not on the source
   emitted declarations faithfully encode the source logic, and that an emitted statement means
   what the source statement means, are separate obligations (issue #5). The exporters
   (tools/lean-export, tools/rocq-export) and `arlk absorb`/`absorb-mm`/`absorb-hol`/`absorb-agda` only
-  produce text. `absorb-agda` ([src/agda.almd](../src/agda.almd)) and `absorb-isabelle`
-  ([src/isabelle.almd](../src/isabelle.almd), whose proofs are re-found by `simp`) read source, not Agda's
+  produce text. `absorb-agda` ([packages/proofimport/src/agda.almd](../packages/proofimport/src/agda.almd)) and `absorb-isabelle`
+  ([packages/proofimport/src/isabelle.almd](../packages/proofimport/src/isabelle.almd), whose proofs are re-found by `simp`) read source, not Agda's
   checked terms: its output is ordinary types and definitions, so it rests on no assumption at
   all, and whether it means what the Agda module or Isabelle theory means is the translation's obligation
   (the prover accepting the source, tools/agda-export and tools/isabelle-export, is evidence, not
-  proof). In particular the OpenTheory reader ([src/hol.almd](../src/hol.almd)) is not trusted: it
+  proof). In particular the OpenTheory reader ([packages/proofimport/src/hol.almd](../packages/proofimport/src/hol.almd)) is not trusted: it
   runs the article and writes proofs, lemmas, term abbreviations (checked `def`s) and constant
   definitions (checked `def`s); a mistake there is a type error, not a theorem. The statement of an
   exported HOL theorem is written from the article's own `thm` command, and its HOL meaning rests

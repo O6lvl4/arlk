@@ -952,5 +952,5 @@ local fn emit_theorem(sc: AScope, sigs: List[(String, AExpr)], type_names: List[
   ok("theorem ${agda.mangle(th.name)}${generics}${params}${arrow}Eq(_, ${agda.emit(cx, th.lhs)}, ${agda.emit(cx, th.rhs)}) =\n  ${proof}")
 }
 
-// Tests: spec/isabelle_test.almd (a test here would match the agda
+// Tests: tests/isabelle_test.almd (a test here would match the agda
 // module's variants in a native test build: almide/almide#3422).
